@@ -1,0 +1,97 @@
+{
+  "table": "knowledge_nutrition",
+  "rows": [
+    {
+      "id": "knu-1",
+      "nutrient_slug": "sugar",
+      "nutrient_name": "Sugar",
+      "nutrient_name_zh": "糖",
+      "guidance_type": "limit",
+      "daily_value": "<50g free sugars (WHO); <25g for additional health benefits",
+      "guidance_en": "Free sugars should comprise <10% of total energy intake. High sugar intake is linked to obesity, type 2 diabetes, and dental caries. Products with >22.5g sugar per 100g are considered HIGH sugar.",
+      "guidance_zh": "游離糖應佔總能量攝入的少於10%。高糖攝入與肥胖、二型糖尿病和齲齒相關。每100克含糖量多於22.5克被視為高糖。",
+      "is_flagged_high": true,
+      "is_flagged_low": false,
+      "high_threshold_per_100g": 22.5,
+      "labeling_rules_json": {
+        "UK": "Red (>22.5g/100g), Amber (5-22.5g), Green (<5g)",
+        "EU": ">22.5g = HIGH per 100g",
+        "WHO": "<10% of total energy from free sugars"
+      },
+      "related_conditions_json": [
+        "diabetes",
+        "obesity",
+        "heart-health",
+        "fatty-liver"
+      ]
+    },
+    {
+      "id": "knu-2",
+      "nutrient_slug": "sodium",
+      "nutrient_name": "Sodium",
+      "nutrient_name_zh": "鈉",
+      "guidance_type": "limit",
+      "daily_value": "<2000mg (WHO); <1500mg (AHA)",
+      "guidance_en": "Excess sodium is the leading dietary risk factor for hypertension and cardiovascular disease. 75% of dietary sodium comes from processed foods. Products with >600mg sodium per 100g are HIGH.",
+      "guidance_zh": "過量鈉是高血壓和心血管疾病的主要飲食風險因素。75%的膳食鈉來自加工食品。每100克含鈉量多於600毫克為高鈉。",
+      "is_flagged_high": true,
+      "is_flagged_low": false,
+      "high_threshold_per_100g": 600,
+      "labeling_rules_json": {
+        "UK": ">1.5g salt (600mg sodium)/100g = RED",
+        "WHO": "<5g salt (<2000mg sodium) daily",
+        "HK": "Voluntary nutrition labeling — 'low sodium' = <120mg/100g"
+      },
+      "related_conditions_json": [
+        "hypertension",
+        "heart-health",
+        "kidney-disease"
+      ]
+    },
+    {
+      "id": "knu-3",
+      "nutrient_slug": "fiber",
+      "nutrient_name": "Dietary Fiber",
+      "nutrient_name_zh": "膳食纖維",
+      "guidance_type": "encourage",
+      "daily_value": "25-30g/day",
+      "guidance_en": "Adequate fiber intake reduces risk of cardiovascular disease, type 2 diabetes, and colorectal cancer. Products with >6g fiber per 100g are HIGH fiber. Ultra-processed foods typically lack fiber.",
+      "guidance_zh": "充足纖維攝入可降低心血管疾病、二型糖尿病和結直腸癌的風險。每100克含纖維量多於6克為高纖。超加工食品通常缺乏纖維。",
+      "is_flagged_high": false,
+      "is_flagged_low": true,
+      "high_threshold_per_100g": 6,
+      "low_threshold_per_100g": 0.5,
+      "labeling_rules_json": {
+        "UK": ">6g/100g = HIGH; >3g = SOURCE",
+        "EU": ">6g/100g = high fiber; >3g = source of fiber"
+      },
+      "related_conditions_json": [
+        "diabetes",
+        "heart-health",
+        "ibs",
+        "gut-health"
+      ]
+    },
+    {
+      "id": "knu-4",
+      "nutrient_slug": "ultra-processing",
+      "nutrient_name": "Ultra-Processing (NOVA)",
+      "nutrient_name_zh": "超加工（NOVA分類）",
+      "guidance_type": "warn",
+      "guidance_en": "NOVA Group 4 (ultra-processed foods) are industrial formulations made from substances extracted from foods. Linked to higher all-cause mortality, cardiovascular disease, and obesity. Products with >5 ingredients including unrecognizable ones are classified as UPF.",
+      "guidance_zh": "NOVA第四類（超加工食品）是由從食物中提取的物質製成的工業配方。與較高的全因死亡率、心血管疾病和肥胖相關。含超過5種成分且包含無法辨識成分的產品被歸類為超加工食品。",
+      "is_flagged_high": true,
+      "is_flagged_low": false,
+      "labeling_rules_json": {
+        "NOVA": "Group 4 = Ultra-processed. Indicators: >5 ingredients, presence of unrecognizable additives, industrial formulation"
+      },
+      "related_conditions_json": [
+        "obesity",
+        "heart-health",
+        "diabetes",
+        "general-health"
+      ]
+    }
+  ],
+  "seq": 11
+}

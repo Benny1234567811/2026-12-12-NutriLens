@@ -1,0 +1,123 @@
+{
+  "table": "ingredients",
+  "rows": [
+    {
+      "id": "ing-1",
+      "scan_id": "scan-1",
+      "original_text": "じゃがいも",
+      "translated_en": "Potato",
+      "translated_zh": "馬鈴薯",
+      "verdict": "green",
+      "category": "Main Ingredient",
+      "is_additive": false,
+      "explanation_en": "Whole food. Rich in potassium and vitamin C. No dietary concerns.",
+      "explanation_zh": "天然食材。富含鉀和維他命C。無飲食顧慮。",
+      "health_standard": "FDA GRAS (Generally Recognized as Safe)"
+    },
+    {
+      "id": "ing-2",
+      "scan_id": "scan-1",
+      "original_text": "植物油",
+      "translated_en": "Vegetable Oil",
+      "translated_zh": "植物油",
+      "verdict": "green",
+      "category": "Oil",
+      "is_additive": false,
+      "explanation_en": "Plant-based cooking oil. May contain palm, canola, or sunflower oil. Generally safe for most diets.",
+      "explanation_zh": "植物食用油。可能含棕櫚油、菜籽油或葵花籽油。對大部分飲食安全。",
+      "health_standard": "Codex Alimentarius — Standard for Named Vegetable Oils"
+    },
+    {
+      "id": "ing-3",
+      "scan_id": "scan-1",
+      "original_text": "香辛料",
+      "translated_en": "Spices",
+      "translated_zh": "香料",
+      "verdict": "green",
+      "category": "Flavoring",
+      "is_additive": false,
+      "explanation_en": "Natural spice blend. Adds flavor without chemical additives.",
+      "explanation_zh": "天然香料混合。不含化學添加物。",
+      "health_standard": "FDA 21 CFR 182.10 — Spices"
+    },
+    {
+      "id": "ing-4",
+      "scan_id": "scan-1",
+      "original_text": "グルタミン酸ナトリウム",
+      "translated_en": "Monosodium Glutamate (MSG)",
+      "translated_zh": "味精（谷氨酸鈉）",
+      "verdict": "yellow",
+      "category": "Flavor Enhancer",
+      "is_additive": true,
+      "explanation_en": "Common flavor enhancer (E621). The FDA classifies MSG as safe, but some people report sensitivity symptoms like headaches. Not recommended for Clean Eating diets.",
+      "explanation_zh": "常見增味劑（E621）。美國FDA將味精歸類為安全，但部分人報告有頭痛等敏感症狀。不建議潔淨飲食者食用。",
+      "health_standard": "FDA GRAS — E621 (EU)"
+    },
+    {
+      "id": "ing-5",
+      "scan_id": "scan-1",
+      "original_text": "調味料（アミノ酸等）",
+      "translated_en": "Seasoning (Amino Acids)",
+      "translated_zh": "調味料（氨基酸類）",
+      "verdict": "yellow",
+      "category": "Flavor Enhancer",
+      "is_additive": true,
+      "explanation_en": "A broad Japanese labeling term for amino acid-based seasonings, often including MSG and disodium inosinate. Check for sensitivity if avoiding glutamates.",
+      "explanation_zh": "日本標籤的廣泛術語，指氨基酸類調味料，通常包括味精和肌苷酸二鈉。若避免谷氨酸，請注意敏感反應。",
+      "health_standard": "Japan Food Labeling Act — Article 3"
+    },
+    {
+      "id": "ing-6",
+      "scan_id": "scan-1",
+      "original_text": "カラメル色素",
+      "translated_en": "Caramel Color",
+      "translated_zh": "焦糖色素",
+      "verdict": "yellow",
+      "category": "Colorant",
+      "is_additive": true,
+      "explanation_en": "Food coloring additive (E150). Some types (Class III/IV) may contain 4-MEI, a compound flagged by IARC as possibly carcinogenic. Regulated but debated.",
+      "explanation_zh": "食用色素添加劑（E150）。某些類型（第三/四類）可能含有4-MEI，國際癌症研究機構標記為可能致癌物。受監管但仍有爭議。",
+      "health_standard": "IARC 2B — Possibly Carcinogenic / EFSA Regulated"
+    },
+    {
+      "id": "ing-7",
+      "scan_id": "scan-1",
+      "original_text": "酸化防止剤（ビタミンE）",
+      "translated_en": "Antioxidant (Vitamin E)",
+      "translated_zh": "抗氧化劑（維他命E）",
+      "verdict": "green",
+      "category": "Preservative",
+      "is_additive": true,
+      "explanation_en": "Natural antioxidant (E306) derived from Vitamin E. Prevents oil rancidity. Considered safe and beneficial.",
+      "explanation_zh": "天然抗氧化劑（E306），源自維他命E。防止油脂氧化變質。被認為安全且有益。",
+      "health_standard": "FDA GRAS — E306 (EU)"
+    },
+    {
+      "id": "ing-8",
+      "scan_id": "scan-1",
+      "original_text": "香料",
+      "translated_en": "Artificial Flavoring",
+      "translated_zh": "人工香料",
+      "verdict": "yellow",
+      "category": "Flavoring",
+      "is_additive": true,
+      "explanation_en": "Synthetic flavor blend. Exact composition is proprietary and not disclosed. Flagged for Clean Eating diets due to undisclosed chemical origin.",
+      "explanation_zh": "合成香料混合。確切成分屬商業機密，不予公開。因化學來源不明，被潔淨飲食過濾器標記。",
+      "health_standard": "FDA 21 CFR 172.515 — Synthetic Flavoring"
+    },
+    {
+      "id": "ing-9",
+      "scan_id": "scan-1",
+      "original_text": "デキストリン",
+      "translated_en": "Dextrin",
+      "translated_zh": "糊精",
+      "verdict": "yellow",
+      "category": "Additive",
+      "is_additive": true,
+      "explanation_en": "A starch-derived carbohydrate used as a binder and thickener. Low nutritional value. Not Keto-Friendly due to carb content, but generally safe.",
+      "explanation_zh": "由澱粉衍生的碳水化合物，用作黏合劑和增稠劑。營養價值低。因含碳水化合物不符合生酮飲食，但一般安全。",
+      "health_standard": "FDA GRAS — E1400 (EU)"
+    }
+  ],
+  "seq": 2
+}

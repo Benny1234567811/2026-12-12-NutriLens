@@ -1,0 +1,91 @@
+{
+  "name": "fullstack-supabase",
+  "backup_exclude": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build",
+    ".expo",
+    ".next",
+    ".cache",
+    "ios",
+    "android",
+    ".metro-tmp"
+  ],
+  "workloads": [
+    {
+      "name": "db",
+      "kind": "tinbase"
+    },
+    {
+      "name": "api",
+      "kind": "node",
+      "dir": "api",
+      "install": [
+        "npm",
+        "install"
+      ],
+      "run": [
+        "node",
+        "--watch",
+        "index.js"
+      ],
+      "port_env": "PORT",
+      "image": "rn-api:dev",
+      "env": {
+        "SUPABASE_URL": "${route.db}",
+        "SUPABASE_SERVICE_ROLE_KEY": "${workload.db.service_key}"
+      }
+    },
+    {
+      "name": "web",
+      "kind": "static",
+      "dir": "web",
+      "image": "rn-web:dev"
+    },
+    {
+      "name": "mobile",
+      "kind": "node",
+      "dir": "mobile",
+      "install": [
+        "npm",
+        "install",
+        "--legacy-peer-deps"
+      ],
+      "run": [
+        "sh",
+        "-lc",
+        "export HOME=/data/.cache; export JETPLANE_HOME=/data/.cache; export JETPLANE_STORE_RO=/cache/.jetplane/tstore; [ -L $HOME/.jetplane/tstore ] && rm -f $HOME/.jetplane/tstore; mkdir -p $HOME/.jetplane/tstore; export METRO_CACHE_DIR=/data/.cache/metro-cache; export METRO_CACHE_SEED=/cache/.metro-cache; mkdir -p $METRO_CACHE_DIR; [ -d $METRO_CACHE_DIR-filemap ] || cp -r /cache/.metro-cache-filemap $METRO_CACHE_DIR-filemap 2>/dev/null || mkdir -p $METRO_CACHE_DIR-filemap; export EXPO_NO_TELEMETRY=1; exec npx expo start --port $PORT"
+      ],
+      "image": "rn-mobile:dev",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "${route.api}",
+        "EXPO_PUBLIC_SUPABASE_URL": "${route.db}",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "${workload.db.anon_key}",
+        "EXPO_PUBLIC_RAPIDNATIVE_MODE": "staging",
+        "TMPDIR": "/data/.metro-tmp",
+        "EXPO_DEV_SERVER_ORIGIN": "${route.mobile}",
+        "EXPO_PACKAGER_PROXY_URL": "${route.mobile}",
+        "JETPLANE_MAX_WORKERS": "4"
+      },
+      "primary": true,
+      "build": [
+        [
+          "sh",
+          "-lc",
+          "apt-get update -qq && apt-get install -y -qq curl unzip >/dev/null && npm install -g bun@latest >/dev/null"
+        ],
+        [
+          "sh",
+          "-lc",
+          "find node_modules \\( -name '*.map' -o -name '*.md' -o -name '*.markdown' -o -name '*.flow' \\) -type f -delete 2>/dev/null; echo pruned to $(find node_modules | wc -l) entries"
+        ],
+        [
+          "sh",
+          "-lc",
+          "rm -f .env .env.*; printf 'import { View } from \"react-native\";\\nimport \"lucide-react-native\";\\nimport \"expo-linear-gradient\";\\nimport \"expo-constants\";\\nimport \"expo-image\";\\nimport \"expo-image-picker\";\\nimport \"expo-web-browser\";\\nimport \"expo-linking\";\\nimport \"date-fns\";\\nimport \"@gorhom/bottom-sheet\";\\nimport \"@legendapp/motion\";\\nexport default function W(){ return <View/>; }\\n' > 'app/zz-warm.tsx' && JETPLANE_NO_CSS_WATCH=1 METRO_CACHE_DIR=/cache/.metro-cache EXPO_NO_TELEMETRY=1 EXPO_PUBLIC_SUPABASE_URL=__ORCHD_ENV_SUPABASE_URL__ EXPO_PUBLIC_SUPABASE_ANON_KEY=__ORCHD_ENV_SUPABASE_ANON_KEY__ EXPO_PUBLIC_API_URL=__ORCHD_ENV_API_URL__ EXPO_PUBLIC_RAPIDNATIVE_MODE=staging npx jetplane serve --port 8090 & JP=$!; ok=0; for i in $(seq 1 120); do curl -sf localhost:8090/status >/dev/null 2>&1 && { ok=1; break; }; kill -0 $JP 2>/dev/null || break; sleep 5; done; [ $ok = 1 ] && curl -sf localhost:8090/ -H 'expo-platform: ios' -o /dev/null; kill $JP 2>/dev/null; wait $JP 2>/dev/null; pkill -f jetplane-serve-thin 2>/dev/null; pkill -f \"tailwind/v3/child\" 2>/dev/null; sleep 1; rm -f 'app/zz-warm.tsx'; ls /cache/.jetplane/images/*/main.ios.bundle /cache/.jetplane/images/*/main.web.bundle"
+        ]
+      ]
+    }
+  ]
+}

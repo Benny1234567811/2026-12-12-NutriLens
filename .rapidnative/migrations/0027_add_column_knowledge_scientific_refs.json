@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "notes_zh",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 27
+}

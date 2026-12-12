@@ -1,0 +1,95 @@
+{
+  "op": "create_table",
+  "table": "scans",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "product_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "product_name_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "product_name_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "brand",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "origin_language",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "image_url",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "decision",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "decision_label_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "decision_label_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "reasons_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "nutrition_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "scientific_explanation_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "scientific_explanation_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "concerns_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "concerns_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "alternatives_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 5
+}

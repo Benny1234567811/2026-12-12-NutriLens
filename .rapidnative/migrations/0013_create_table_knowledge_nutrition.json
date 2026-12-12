@@ -1,0 +1,80 @@
+{
+  "op": "create_table",
+  "table": "knowledge_nutrition",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "nutrient_slug",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "nutrient_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "nutrient_name_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "guidance_type",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "daily_value",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "guidance_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "guidance_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "is_flagged_high",
+      "type": "boolean",
+      "nullable": false
+    },
+    {
+      "name": "is_flagged_low",
+      "type": "boolean",
+      "nullable": false
+    },
+    {
+      "name": "high_threshold_per_100g",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "low_threshold_per_100g",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "labeling_rules_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "related_conditions_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 13
+}

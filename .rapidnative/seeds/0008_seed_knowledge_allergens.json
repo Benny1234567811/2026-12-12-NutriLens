@@ -1,0 +1,160 @@
+{
+  "table": "knowledge_allergens",
+  "rows": [
+    {
+      "id": "kal-1",
+      "allergen_name": "Wheat",
+      "allergen_name_zh": "小麥",
+      "category": "Grain / Cereal",
+      "official_status_json": {
+        "US": "FALCPA major allergen — mandatory labeling",
+        "EU": "Annex II allergen — mandatory labeling",
+        "JP": "Mandatory labeling (specified raw material)",
+        "HK": "Mandatory labeling under Cap. 132W"
+      },
+      "hidden_sources_json": [
+        {
+          "source": "Soy sauce",
+          "note": "Traditional brewed soy sauce contains wheat",
+          "note_zh": "傳統釀造醬油含小麥"
+        },
+        {
+          "source": "Malt vinegar",
+          "note": "Derived from barley but may contain wheat traces",
+          "note_zh": "來自大麥但可能含小麥微量"
+        },
+        {
+          "source": "Modified food starch",
+          "note": "May be wheat-derived unless specified otherwise",
+          "note_zh": "除非另有說明，可能來自小麥"
+        },
+        {
+          "source": "Dextrin",
+          "note": "Often wheat-based in Asian products",
+          "note_zh": "在亞洲產品中常以小麥為基礎"
+        }
+      ],
+      "cross_contamination_note_en": "Oats are frequently cross-contaminated with wheat during growing and processing. Choose certified gluten-free oats.",
+      "cross_contamination_note_zh": "燕麥在種植和加工過程中經常被小麥交叉污染。選擇認證無麩質燕麥。",
+      "regional_labeling_json": {
+        "JP": "Must declare wheat as 小麦 even in compound ingredients",
+        "HK": "Must declare under 'allergens' section — may use 麩質 or 小麥",
+        "CN": "Wheat must be declared per GB 7718-2011"
+      },
+      "common_foods_json": [
+        "Bread",
+        "Pasta",
+        "Noodles",
+        "Crackers",
+        "Cakes",
+        "Beer",
+        "Soy sauce",
+        "Battered foods"
+      ],
+      "severity_level": "high"
+    },
+    {
+      "id": "kal-2",
+      "allergen_name": "Soy",
+      "allergen_name_zh": "大豆",
+      "category": "Legume",
+      "official_status_json": {
+        "US": "FALCPA major allergen",
+        "EU": "Annex II allergen",
+        "JP": "Mandatory labeling — recommended",
+        "HK": "Mandatory labeling"
+      },
+      "hidden_sources_json": [
+        {
+          "source": "Lecithin (E322)",
+          "note": "Often soy-derived — used as emulsifier in chocolate and baked goods",
+          "note_zh": "常為大豆來源——用作朱古力和烘焙食品中的乳化劑"
+        },
+        {
+          "source": "Vegetable protein",
+          "note": "May be soy protein unless source is specified",
+          "note_zh": "除非標明來源，否則可能為大豆蛋白"
+        },
+        {
+          "source": "Natural flavouring",
+          "note": "Carrier may be soy-based",
+          "note_zh": "載體可能為大豆基礎"
+        },
+        {
+          "source": "Miso paste",
+          "note": "Fermented soybean paste — not always obvious in ingredient lists",
+          "note_zh": "發酵大豆醬——成分表中並不總是明確"
+        }
+      ],
+      "cross_contamination_note_en": "Soy is one of the most common hidden allergens. Found in ~60% of processed foods. Those with soy allergy should also be cautious with other legumes.",
+      "cross_contamination_note_zh": "大豆是最常見的隱藏過敏原之一。存在於約60%的加工食品中。大豆過敏者也應注意其他豆類。",
+      "regional_labeling_json": {
+        "JP": "大豆 must be declared; soy sauce and miso count as soy",
+        "HK": "Must be declared as 大豆 under allergen labeling",
+        "CN": "Mandatory per GB 7718-2011"
+      },
+      "common_foods_json": [
+        "Soy sauce",
+        "Tofu",
+        "Edamame",
+        "Miso",
+        "Tempeh",
+        "Soy milk",
+        "Many processed foods (lecithin)"
+      ],
+      "severity_level": "high"
+    },
+    {
+      "id": "kal-3",
+      "allergen_name": "Milk",
+      "allergen_name_zh": "牛奶",
+      "category": "Dairy",
+      "official_status_json": {
+        "US": "FALCPA major allergen",
+        "EU": "Annex II allergen — includes lactose",
+        "JP": "Mandatory labeling",
+        "HK": "Mandatory labeling"
+      },
+      "hidden_sources_json": [
+        {
+          "source": "Whey protein",
+          "note": "Dairy byproduct common in protein bars, breads, and processed meats",
+          "note_zh": "乳製品副產品，常見於蛋白棒、麵包和加工肉類"
+        },
+        {
+          "source": "Casein / Caseinate",
+          "note": "Milk protein used as binder in non-dairy seeming products",
+          "note_zh": "用作看似非乳製產品中黏合劑的牛奶蛋白"
+        },
+        {
+          "source": "Lactose / Lactose monohydrate",
+          "note": "Milk sugar used as filler in medications and processed foods",
+          "note_zh": "用作藥物和加工食品填充劑的乳糖"
+        },
+        {
+          "source": "Ghee / Clarified butter",
+          "note": "Sometimes marketed as 'dairy-free' but contains milk fat",
+          "note_zh": "有時以'無乳製品'銷售但含乳脂"
+        }
+      ],
+      "cross_contamination_note_en": "Dark chocolate frequently shares equipment with milk chocolate. Look for 'may contain milk' warnings.",
+      "cross_contamination_note_zh": "黑朱古力經常與牛奶朱古力共用設備。留意'可能含牛奶'的警告。",
+      "regional_labeling_json": {
+        "JP": "乳 must be declared; 乳糖 must be specified",
+        "HK": "Must declare as 奶類 or 乳製品"
+      },
+      "common_foods_json": [
+        "Cheese",
+        "Yogurt",
+        "Butter",
+        "Cream",
+        "Ice cream",
+        "Milk chocolate",
+        "Whey protein",
+        "Baked goods"
+      ],
+      "severity_level": "high"
+    }
+  ],
+  "seq": 8
+}

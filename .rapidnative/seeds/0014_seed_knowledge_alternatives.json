@@ -1,0 +1,72 @@
+{
+  "table": "knowledge_alternatives",
+  "rows": [
+    {
+      "id": "kalc-1",
+      "source_product_id": "scan-1",
+      "source_product_type": "scan",
+      "alternative_product_name": "Calbee Baked Crisps - Lightly Salted",
+      "alternative_product_name_zh": "卡樂B焗薯片 - 輕鹽味",
+      "alternative_brand": "Calbee",
+      "alternative_brand_zh": "卡樂B",
+      "why_better_en": "Baked not fried (45% less fat), no MSG, 45% less sodium (375mg vs 680mg per 100g), all-natural seasoning. Fits Clean Eating standards.",
+      "why_better_zh": "焗製非油炸（脂肪少45%），不含味精，鈉含量少45%（每100克375毫克對比680毫克），全天然調味。符合潔淨飲食標準。",
+      "improvement_score": 78,
+      "diet_compatibility_json": {
+        "halal": true,
+        "keto": false,
+        "clean-eating": true,
+        "low-sodium": true,
+        "diabetes-friendly": true
+      },
+      "category": "Snacks - Potato Chips",
+      "is_premium": false,
+      "image_url": "https://picsum.photos/seed/calbee-baked/200/200"
+    },
+    {
+      "id": "kalc-2",
+      "source_product_id": "scan-1",
+      "source_product_type": "scan",
+      "alternative_product_name": "Greendotdot Organic Veggie Chips",
+      "alternative_product_name_zh": "點點綠有機蔬菜脆片",
+      "alternative_brand": "Greendotdot",
+      "alternative_brand_zh": "點點綠",
+      "why_better_en": "USDA Organic certified, baked (not fried), zero artificial additives, 70% less sodium. Whole vegetable slices — visible food, not processed paste.",
+      "why_better_zh": "USDA有機認證，焗製（非油炸），零人工添加物，鈉含量少70%。全蔬菜切片——肉眼可見的食物，非加工糊狀物。",
+      "improvement_score": 92,
+      "diet_compatibility_json": {
+        "halal": true,
+        "keto": false,
+        "clean-eating": true,
+        "low-sodium": true,
+        "diabetes-friendly": true,
+        "vegan": true
+      },
+      "category": "Snacks - Vegetable Chips",
+      "is_premium": true,
+      "image_url": "https://picsum.photos/seed/greendotdot/200/200"
+    },
+    {
+      "id": "kalc-3",
+      "source_product_id": "scan-2",
+      "source_product_type": "scan",
+      "alternative_product_name": "Meiji Dark Chocolate Biscuits 72%",
+      "alternative_product_name_zh": "明治黑朱古力餅乾 72%",
+      "alternative_brand": "Meiji",
+      "alternative_brand_zh": "明治",
+      "why_better_en": "55% less sugar (17g vs 38g per 100g), real cocoa butter (no palm oil), higher cocoa content (more antioxidants), no artificial flavours.",
+      "why_better_zh": "糖分少55%（每100克17克對比38克），真實可可脂（無棕櫚油），可可含量更高（更多抗氧化劑），無人工香料。",
+      "improvement_score": 72,
+      "diet_compatibility_json": {
+        "halal": true,
+        "keto": false,
+        "clean-eating": true,
+        "low-sugar": true
+      },
+      "category": "Snacks - Chocolate Biscuits",
+      "is_premium": false,
+      "image_url": "https://picsum.photos/seed/meiji-dark/200/200"
+    }
+  ],
+  "seq": 14
+}

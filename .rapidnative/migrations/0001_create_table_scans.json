@@ -1,0 +1,70 @@
+{
+  "op": "create_table",
+  "table": "scans",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "product_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "product_name_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "product_name_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "brand",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "origin_language",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "image_url",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "verdict",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "verdict_label_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "verdict_label_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "summary_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "summary_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 1
+}

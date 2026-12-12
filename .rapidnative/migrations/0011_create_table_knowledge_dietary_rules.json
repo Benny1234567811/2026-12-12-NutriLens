@@ -1,0 +1,65 @@
+{
+  "op": "create_table",
+  "table": "knowledge_dietary_rules",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "diet_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "diet_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "diet_name_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "rules_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "allowed_categories_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "restricted_categories_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "flagged_additives_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "notes_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "notes_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 11
+}

@@ -1,0 +1,180 @@
+{
+  "table": "knowledge_dietary_rules",
+  "rows": [
+    {
+      "id": "kdr-1",
+      "diet_id": "halal",
+      "diet_name": "Halal",
+      "diet_name_zh": "清真",
+      "category": "religious",
+      "rules_json": {
+        "pork": "forbidden",
+        "alcohol": "forbidden",
+        "carnivorous_animals": "forbidden",
+        "blood": "forbidden",
+        "improperly_slaughtered": "forbidden",
+        "seafood": "generally_allowed",
+        "gelatin": "must_be_halal_certified"
+      },
+      "allowed_categories_json": [
+        "vegetables",
+        "fruits",
+        "grains",
+        "dairy (halal certified)",
+        "seafood",
+        "halal-certified meat",
+        "eggs",
+        "legumes",
+        "nuts and seeds"
+      ],
+      "restricted_categories_json": [
+        "pork and pork derivatives",
+        "alcohol and alcohol-derived",
+        "non-halal meat",
+        "blood products",
+        "gelatin (non-halal source)"
+      ],
+      "flagged_additives_json": [
+        {
+          "additive": "E120 (Carmine/Cochineal)",
+          "reason": "Derived from insects — not halal by some interpretations",
+          "reason_zh": "源自昆蟲——某些解釋認為不符合清真"
+        },
+        {
+          "additive": "E441 (Gelatin)",
+          "reason": "Must be from halal-slaughtered animals or fish",
+          "reason_zh": "必須來自清真屠宰動物或魚類"
+        },
+        {
+          "additive": "E422 (Glycerol)",
+          "reason": "May be animal-derived — verify source",
+          "reason_zh": "可能為動物來源——需確認來源"
+        },
+        {
+          "additive": "E1510 (Ethanol)",
+          "reason": "Alcohol — not halal",
+          "reason_zh": "酒精——不符合清真"
+        }
+      ],
+      "notes_en": "Halal certification requirements vary by region and certifying body. When in doubt, look for official halal certification marks (e.g., JAKIM Malaysia, MUI Indonesia, IFANCA).",
+      "notes_zh": "清真認證要求因地區和認證機構而異。如有疑問，查看官方清真認證標誌（如馬來西亞JAKIM、印尼MUI、IFANCA）。"
+    },
+    {
+      "id": "kdr-2",
+      "diet_id": "keto",
+      "diet_name": "Keto-Friendly",
+      "diet_name_zh": "生酮友好",
+      "category": "lifestyle",
+      "rules_json": {
+        "max_carbs_per_100g": 10,
+        "max_sugar_per_serving": 5,
+        "high_fat": "encouraged",
+        "moderate_protein": "encouraged",
+        "grains": "avoid",
+        "sugar": "avoid",
+        "starchy_vegetables": "avoid",
+        "most_fruits": "avoid"
+      },
+      "allowed_categories_json": [
+        "meat and poultry",
+        "fish and seafood",
+        "eggs",
+        "high-fat dairy",
+        "nuts and seeds (low carb)",
+        "non-starchy vegetables",
+        "healthy oils",
+        "avocados"
+      ],
+      "restricted_categories_json": [
+        "grains and wheat products",
+        "sugar and sweeteners",
+        "starchy vegetables (potato, corn)",
+        "most fruits",
+        "legumes",
+        "processed foods with hidden carbs"
+      ],
+      "flagged_additives_json": [
+        {
+          "additive": "Maltodextrin",
+          "reason": "High glycemic index — spikes blood sugar",
+          "reason_zh": "高升糖指數——導致血糖飆升"
+        },
+        {
+          "additive": "Dextrin",
+          "reason": "Starch-derived carbohydrate — not keto-compatible",
+          "reason_zh": "澱粉衍生碳水化合物——不符合生酮"
+        },
+        {
+          "additive": "Modified starches (E1400-E1451)",
+          "reason": "Digestible carbs that count toward daily limit",
+          "reason_zh": "可消化碳水化合物，計入每日限額"
+        }
+      ],
+      "notes_en": "Ketogenic diet typically aims for <50g total carbs/day (or <20-30g net carbs). Products with >5g net carbs per serving may not be suitable.",
+      "notes_zh": "生酮飲食通常目標為每日總碳水化合物少於50克（或淨碳水化合物少於20-30克）。每份淨碳水化合物多於5克的產品可能不適合。"
+    },
+    {
+      "id": "kdr-3",
+      "diet_id": "clean-eating",
+      "diet_name": "Clean Eating",
+      "diet_name_zh": "潔淨飲食",
+      "category": "lifestyle",
+      "rules_json": {
+        "artificial_additives": "avoid",
+        "artificial_colours": "avoid",
+        "artificial_sweeteners": "avoid",
+        "artificial_preservatives": "avoid",
+        "artificial_flavours": "avoid",
+        "refined_sugar": "minimize",
+        "highly_processed": "avoid",
+        "whole_foods": "preferred"
+      },
+      "allowed_categories_json": [
+        "whole fruits and vegetables",
+        "whole grains",
+        "lean proteins",
+        "nuts and seeds",
+        "legumes",
+        "healthy oils",
+        "minimally processed foods"
+      ],
+      "restricted_categories_json": [
+        "ultra-processed foods (NOVA 4)",
+        "products with >5 ingredients",
+        "artificial additives",
+        "refined sugars",
+        "hydrogenated oils"
+      ],
+      "flagged_additives_json": [
+        {
+          "additive": "MSG (E621)",
+          "reason": "Artificial flavour enhancer — flagged by clean eating standards",
+          "reason_zh": "人工增味劑——被潔淨飲食標準標記"
+        },
+        {
+          "additive": "Artificial colours (E100-E199)",
+          "reason": "Synthetic colours — no nutritional value",
+          "reason_zh": "合成色素——無營養價值"
+        },
+        {
+          "additive": "Artificial sweeteners (E950-E969)",
+          "reason": "Chemically processed sweeteners",
+          "reason_zh": "化學加工甜味劑"
+        },
+        {
+          "additive": "Artificial preservatives (E200-E299)",
+          "reason": "Chemical preservatives — prefer natural alternatives",
+          "reason_zh": "化學防腐劑——偏好天然替代品"
+        },
+        {
+          "additive": "High Fructose Corn Syrup",
+          "reason": "Highly processed sweetener — not clean label",
+          "reason_zh": "高度加工甜味劑——非潔淨標籤"
+        }
+      ],
+      "notes_en": "Clean eating emphasizes whole, minimally processed foods. A product with >5 ingredients including unrecognizable ones typically fails clean eating criteria.",
+      "notes_zh": "潔淨飲食強調全食物、最低限度加工。含超過5種成分且包含無法辨識成分的產品通常不符合潔淨飲食標準。"
+    }
+  ],
+  "seq": 9
+}

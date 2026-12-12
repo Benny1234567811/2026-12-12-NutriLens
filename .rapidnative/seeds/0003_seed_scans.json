@@ -1,0 +1,172 @@
+{
+  "table": "scans",
+  "rows": [
+    {
+      "id": "scan-1",
+      "product_name": "カラムーチョ 辛味ポテト",
+      "product_name_en": "Karamucho Spicy Potato Sticks",
+      "product_name_zh": "辣味薯條",
+      "brand": "Koikeya (湖池屋)",
+      "origin_language": "Japanese",
+      "image_url": "https://picsum.photos/seed/karamucho-snack/400/400",
+      "decision": "yellow",
+      "decision_label_en": "Consider Alternatives",
+      "decision_label_zh": "建議考慮其他選擇",
+      "reasons_json": [
+        {
+          "type": "positive",
+          "icon": "check",
+          "text_en": "Fits your Halal preference — no pork or alcohol-derived ingredients",
+          "text_zh": "符合你的清真飲食偏好 — 不含豬肉或酒精衍生成分"
+        },
+        {
+          "type": "positive",
+          "icon": "check",
+          "text_en": "Good protein content (6.2g per serving) from real potato",
+          "text_zh": "優質蛋白質含量（每份6.2克），來自真實馬鈴薯"
+        },
+        {
+          "type": "warning",
+          "icon": "warning",
+          "text_en": "High sodium (680mg per 100g) — exceeds WHO daily recommendation",
+          "text_zh": "高鈉含量（每100克含680毫克）— 超出世衛每日建議攝取量"
+        },
+        {
+          "type": "warning",
+          "icon": "warning",
+          "text_en": "Contains artificial colouring (Caramel Color E150) — flagged by Clean Eating filter",
+          "text_zh": "含人工色素（焦糖色素E150）— 被潔淨飲食過濾器標記"
+        },
+        {
+          "type": "warning",
+          "icon": "warning",
+          "text_en": "Ultra-processed food (NOVA Group 4) — linked to higher health risks",
+          "text_zh": "超加工食品（NOVA第四類）— 與較高健康風險相關"
+        },
+        {
+          "type": "concern",
+          "icon": "info",
+          "text_en": "Contains MSG (E621) — some individuals report sensitivity",
+          "text_zh": "含有味精（E621）— 部分人士報告有敏感反應"
+        }
+      ],
+      "nutrition_json": {
+        "serving_size": "100g",
+        "calories": 512,
+        "protein": "6.2g",
+        "carbs": "54.3g",
+        "fat": "30.1g",
+        "sodium": "680mg",
+        "fiber": "3.8g",
+        "sugar": "2.1g"
+      },
+      "scientific_explanation_en": "Karamucho is a deep-fried potato snack popular in Japan. While potato provides genuine nutrition (potassium, vitamin C, fiber), the deep-frying process introduces oxidized lipids. The combination of MSG, amino acid seasonings, and caramel colouring places this in NOVA Group 4 (ultra-processed). Research published in The BMJ (2019) links ultra-processed foods to a 12% higher risk of cardiovascular disease per 10% increase in dietary share.",
+      "scientific_explanation_zh": "辣味薯條是日本流行的油炸馬鈴薯零食。雖然馬鈴薯提供真實營養（鉀、維他命C、纖維），但油炸過程會引入氧化脂質。味精、氨基酸調味料和焦糖色素的組合將其歸入NOVA第四類（超加工食品）。《英國醫學期刊》（2019年）發表的研究指出，超加工食品的飲食佔比每增加10%，心血管疾病風險便上升12%。",
+      "concerns_en": "Primary concerns: (1) High sodium may contribute to hypertension if consumed regularly. (2) Caramel Color (E150 Class III/IV) may contain 4-MEI, classified as IARC Group 2B. (3) Ultra-processed foods are associated with overconsumption due to hyper-palatability.",
+      "concerns_zh": "主要關注點：（1）高鈉含量如經常食用可能導致高血壓。（2）焦糖色素（E150第三/四類）可能含有4-MEI，被國際癌症研究機構列為2B類。（3）超加工食品因高度可口而容易導致過量食用。",
+      "alternatives_json": [
+        {
+          "name": "Calbee Baked Crisps - Lightly Salted",
+          "name_zh": "卡樂B焗薯片 - 輕鹽味",
+          "brand": "Calbee",
+          "why_en": "Baked not fried, no MSG, 45% less sodium, all-natural seasoning",
+          "why_zh": "焗製非油炸，不含味精，鈉含量少45%，全天然調味",
+          "image_url": "https://picsum.photos/seed/calbee-baked/200/200"
+        },
+        {
+          "name": "Hapi Hapi Real Potato Sticks",
+          "name_zh": "Hapi Hapi 真薯條",
+          "brand": "HapiHapi HK",
+          "why_en": "Air-fried, clean label, no artificial additives, Hong Kong brand",
+          "why_zh": "空氣炸製，潔淨標籤，無人工添加物，香港品牌",
+          "image_url": "https://picsum.photos/seed/hapihapi/200/200"
+        },
+        {
+          "name": "Greendotdot Organic Veggie Chips",
+          "name_zh": "點點綠有機蔬菜脆片",
+          "brand": "Greendotdot",
+          "why_en": "Organic certified, baked, no artificial anything, low sodium",
+          "why_zh": "有機認證，焗製，無任何人造成分，低鈉",
+          "image_url": "https://picsum.photos/seed/greendotdot/200/200"
+        }
+      ]
+    },
+    {
+      "id": "scan-2",
+      "product_name": "ポッキー チョコレート",
+      "product_name_en": "Pocky Chocolate Sticks",
+      "product_name_zh": "百奇朱古力棒",
+      "brand": "Glico (グリコ)",
+      "origin_language": "Japanese",
+      "image_url": "https://picsum.photos/seed/pocky-snack/400/400",
+      "decision": "red",
+      "decision_label_en": "Not Recommended",
+      "decision_label_zh": "不建議食用",
+      "reasons_json": [
+        {
+          "type": "warning",
+          "icon": "warning",
+          "text_en": "High refined sugar (38.2g per 100g) — conflicts with Clean Eating filter",
+          "text_zh": "高精製糖含量（每100克含38.2克）— 與潔淨飲食過濾器衝突"
+        },
+        {
+          "type": "warning",
+          "icon": "warning",
+          "text_en": "Contains palm oil — sustainability and health concerns",
+          "text_zh": "含棕櫚油 — 可持續性及健康關注"
+        },
+        {
+          "type": "concern",
+          "icon": "info",
+          "text_en": "Artificial flavours detected — undisclosed chemical composition",
+          "text_zh": "檢測到人工香料 — 化學成分未公開"
+        },
+        {
+          "type": "concern",
+          "icon": "info",
+          "text_en": "Contains allergens: wheat, soy, milk",
+          "text_zh": "含過敏原：小麥、大豆、牛奶"
+        },
+        {
+          "type": "positive",
+          "icon": "check",
+          "text_en": "No pork-derived ingredients — compatible with Halal preference",
+          "text_zh": "不含豬肉衍生成分 — 符合清真飲食偏好"
+        }
+      ],
+      "nutrition_json": {
+        "serving_size": "100g",
+        "calories": 495,
+        "protein": "7.8g",
+        "carbs": "62.4g",
+        "fat": "23.1g",
+        "sodium": "280mg",
+        "fiber": "2.1g",
+        "sugar": "38.2g"
+      },
+      "scientific_explanation_en": "Pocky is a chocolate-coated biscuit stick manufactured by Glico since 1966. The primary concern is the sugar content — at 38.2g per 100g, a single box exceeds the WHO's recommended daily free sugar intake for an adult. The fat profile includes palm oil, which is high in saturated fat (≈50%). A 2020 meta-analysis in Nutrients journal linked high ultra-processed food consumption to increased risk of type 2 diabetes.",
+      "scientific_explanation_zh": "百奇朱古力棒是Glico自1966年起生產的朱古力塗層餅乾棒。主要關注點是含糖量——每100克含38.2克，一盒已超出世衛建議的成人每日游離糖攝取量。脂肪成分中包含棕櫚油，其飽和脂肪含量高（約50%）。2020年《營養素》期刊的一項綜合分析指出，高攝取超加工食品與二型糖尿病風險增加相關。",
+      "concerns_en": "Primary concerns: (1) Excessive sugar — 38.2g/100g triggers insulin spikes. (2) Palm oil's saturated fat content impacts cardiovascular health. (3) Undisclosed artificial flavours raise transparency concerns for clean-label consumers. (4) Soy lecithin may be a concern for those with soy allergies.",
+      "concerns_zh": "主要關注點：（1）過量糖分 — 每100克含38.2克會引發胰島素飆升。（2）棕櫚油的飽和脂肪影響心血管健康。（3）未公開的人工香料引發潔淨標籤消費者的透明度關注。（4）大豆卵磷脂可能對大豆過敏者構成風險。",
+      "alternatives_json": [
+        {
+          "name": "Meiji Dark Chocolate Biscuits",
+          "name_zh": "明治黑朱古力餅乾",
+          "brand": "Meiji",
+          "why_en": "55% less sugar, real cocoa butter, no artificial flavours",
+          "why_zh": "糖分少55%，真實可可脂，無人工香料",
+          "image_url": "https://picsum.photos/seed/meiji-dark/200/200"
+        },
+        {
+          "name": "Everyday Green Cookie Sticks",
+          "name_zh": "每日綠意餅乾棒",
+          "brand": "Everyday HK",
+          "why_en": "Whole wheat flour, coconut sugar, no palm oil, Hong Kong made",
+          "why_zh": "全麥麵粉，椰子糖，無棕櫚油，香港製造",
+          "image_url": "https://picsum.photos/seed/everyday-green/200/200"
+        }
+      ]
+    }
+  ],
+  "seq": 3
+}

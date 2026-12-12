@@ -1,0 +1,125 @@
+{
+  "op": "create_table",
+  "table": "knowledge_ingredients",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "scientific_name",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "common_names_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "alternative_names_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "local_names_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "function",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "explanation_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "explanation_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "safety_summary_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "safety_summary_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "evidence_level",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "confidence_level",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "dietary_compatibility_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "allergy_info_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "health_considerations_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "pregnancy_note_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "pregnancy_note_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "children_note_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "children_note_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "common_foods_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "related_ingredients_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 8
+}

@@ -1,0 +1,34 @@
+{
+  "table": "scans",
+  "rows": [
+    {
+      "id": "scan-1",
+      "product_name": "カラムーチョ 辛味ポテト",
+      "product_name_en": "Karamucho Spicy Potato Sticks",
+      "product_name_zh": "辣味薯條",
+      "brand": "Koikeya (湖池屋)",
+      "origin_language": "Japanese",
+      "image_url": "https://picsum.photos/seed/karamucho-snack/400/400",
+      "verdict": "yellow",
+      "verdict_label_en": "Caution — 3 flagged additives",
+      "verdict_label_zh": "注意 — 偵測到3種添加物",
+      "summary_en": "This product contains real potato and spices, but includes MSG, caramel color, and artificial flavoring. Safe in moderation, but not suitable for Clean Eating filters.",
+      "summary_zh": "此產品含真實馬鈴薯和香料，但包含味精、焦糖色素和人工香料。適量食用安全，但不符潔淨飲食標準。"
+    },
+    {
+      "id": "scan-2",
+      "product_name": "ポッキー チョコレート",
+      "product_name_en": "Pocky Chocolate Sticks",
+      "product_name_zh": "百奇朱古力棒",
+      "brand": "Glico (グリコ)",
+      "origin_language": "Japanese",
+      "image_url": "https://picsum.photos/seed/pocky-snack/400/400",
+      "verdict": "red",
+      "verdict_label_en": "Avoid — fails multiple filters",
+      "verdict_label_zh": "避免 — 不符合多項過濾條件",
+      "summary_en": "Contains refined sugar, palm oil, artificial flavors, and soy lecithin. Not Keto-Friendly, not Clean Eating. Contains allergens: wheat, soy, milk.",
+      "summary_zh": "含有精製糖、棕櫚油、人工香料和大豆卵磷脂。不符合生酮飲食及潔淨飲食。含過敏原：小麥、大豆、牛奶。"
+    }
+  ],
+  "seq": 1
+}

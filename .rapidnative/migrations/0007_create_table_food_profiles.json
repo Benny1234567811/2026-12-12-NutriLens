@@ -1,0 +1,60 @@
+{
+  "op": "create_table",
+  "table": "food_profiles",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "user_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "health_goals_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "medical_conditions_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "food_allergies_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "lifestyle_diets_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "religious_preferences_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "ingredient_preferences_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "preferred_languages_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "strictness",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 7
+}

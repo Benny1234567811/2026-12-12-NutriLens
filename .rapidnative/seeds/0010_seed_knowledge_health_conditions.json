@@ -1,0 +1,212 @@
+{
+  "table": "knowledge_health_conditions",
+  "rows": [
+    {
+      "id": "khc-1",
+      "condition_id": "diabetes",
+      "condition_name": "Diabetes",
+      "condition_name_zh": "糖尿病",
+      "category": "metabolic",
+      "dietary_guidance_json": {
+        "carbohydrates": "Choose complex, high-fiber carbs; space evenly throughout day",
+        "sugar": "Avoid added sugars; limit natural sugars (fruit juice)",
+        "protein": "Include lean protein with each meal to slow glucose absorption",
+        "fat": "Focus on unsaturated fats; limit saturated and trans fats",
+        "fiber": "Aim for 25-30g/day — soluble fiber especially beneficial",
+        "alcohol": "Limit — can cause hypoglycemia; never drink on empty stomach",
+        "meal_timing": "Regular meals; do not skip — risk of hypoglycemia"
+      },
+      "nutrients_to_watch_json": [
+        {
+          "nutrient": "Sugar",
+          "threshold": ">10g added sugar per serving",
+          "rationale": "Causes rapid blood glucose spike",
+          "rationale_zh": "導致血糖快速飆升"
+        },
+        {
+          "nutrient": "Carbohydrates",
+          "threshold": ">30g net carbs per serving",
+          "rationale": "Significant glycemic load",
+          "rationale_zh": "顯著升糖負荷"
+        },
+        {
+          "nutrient": "Sodium",
+          "threshold": ">400mg per serving",
+          "rationale": "Increased cardiovascular risk in diabetes",
+          "rationale_zh": "糖尿病患者心血管風險增加"
+        }
+      ],
+      "nutrients_to_encourage_json": [
+        {
+          "nutrient": "Fiber",
+          "rationale": "Slows glucose absorption and improves glycemic control",
+          "rationale_zh": "減緩葡萄糖吸收，改善血糖控制"
+        },
+        {
+          "nutrient": "Protein",
+          "rationale": "Provides satiety and stabilizes blood sugar",
+          "rationale_zh": "提供飽腹感並穩定血糖"
+        },
+        {
+          "nutrient": "Magnesium",
+          "rationale": "Low magnesium linked to insulin resistance",
+          "rationale_zh": "低鎂與胰島素抵抗有關"
+        }
+      ],
+      "flagged_ingredients_json": [
+        {
+          "ingredient": "Maltodextrin",
+          "reason": "Glycemic index higher than table sugar — rapid blood sugar spike",
+          "reason_zh": "升糖指數高於蔗糖——血糖快速飆升"
+        },
+        {
+          "ingredient": "High Fructose Corn Syrup",
+          "reason": "Linked to insulin resistance and fatty liver",
+          "reason_zh": "與胰島素抵抗和脂肪肝相關"
+        },
+        {
+          "ingredient": "Dextrose",
+          "reason": "Pure glucose — immediate blood sugar impact",
+          "reason_zh": "純葡萄糖——即刻血糖影響"
+        },
+        {
+          "ingredient": "Refined flour",
+          "reason": "Rapidly digested — lacks fiber buffer",
+          "reason_zh": "快速消化——缺乏纖維緩衝"
+        }
+      ],
+      "summary_en": "People with diabetes should prioritize low glycemic index foods, monitor carbohydrate intake, and avoid hidden sugars. Even 'sugar-free' products may contain maltodextrin or other high-GI fillers.",
+      "summary_zh": "糖尿病患者應優先選擇低升糖指數食物，監測碳水化合物攝入量，避免隱形糖分。即使是'無糖'產品也可能含有麥芽糊精或其他高升糖指數填充劑。"
+    },
+    {
+      "id": "khc-2",
+      "condition_id": "hypertension",
+      "condition_name": "High Blood Pressure",
+      "condition_name_zh": "高血壓",
+      "category": "cardiovascular",
+      "dietary_guidance_json": {
+        "sodium": "Limit to <2000mg/day (DASH diet: <1500mg)",
+        "potassium": "Increase — helps counter sodium effects",
+        "processed_foods": "Minimize — primary source of hidden sodium",
+        "alcohol": "Limit — raises blood pressure",
+        "caffeine": "Moderate — short-term BP increase possible"
+      },
+      "nutrients_to_watch_json": [
+        {
+          "nutrient": "Sodium",
+          "threshold": ">400mg per serving",
+          "rationale": "Major contributor to hypertension",
+          "rationale_zh": "高血壓的主要因素"
+        },
+        {
+          "nutrient": "Saturated Fat",
+          "threshold": ">5g per serving",
+          "rationale": "Impacts cardiovascular health",
+          "rationale_zh": "影響心血管健康"
+        }
+      ],
+      "nutrients_to_encourage_json": [
+        {
+          "nutrient": "Potassium",
+          "rationale": "Helps lower blood pressure by balancing sodium",
+          "rationale_zh": "通過平衡鈉來幫助降低血壓"
+        },
+        {
+          "nutrient": "Magnesium",
+          "rationale": "Helps relax blood vessels",
+          "rationale_zh": "幫助放鬆血管"
+        },
+        {
+          "nutrient": "Fiber",
+          "rationale": "Associated with lower blood pressure",
+          "rationale_zh": "與較低血壓相關"
+        }
+      ],
+      "flagged_ingredients_json": [
+        {
+          "ingredient": "MSG",
+          "reason": "Contains sodium — contributes to total sodium load",
+          "reason_zh": "含鈉——增加總鈉負荷"
+        },
+        {
+          "ingredient": "Sodium benzoate",
+          "reason": "Sodium-based preservative",
+          "reason_zh": "鈉基防腐劑"
+        },
+        {
+          "ingredient": "Baking soda (sodium bicarbonate)",
+          "reason": "Significant sodium source in baked goods",
+          "reason_zh": "烘焙食品中的重要鈉來源"
+        },
+        {
+          "ingredient": "Disodium phosphate",
+          "reason": "Sodium-containing additive",
+          "reason_zh": "含鈉添加劑"
+        }
+      ],
+      "summary_en": "The DASH (Dietary Approaches to Stop Hypertension) diet is the gold standard. Focus on reducing sodium from all sources — 75% of dietary sodium comes from processed and restaurant foods, not the salt shaker.",
+      "summary_zh": "DASH（阻止高血壓的飲食方法）飲食是黃金標準。重點是減少所有來源的鈉——75%的膳食鈉來自加工和餐館食品，而非鹽瓶。"
+    },
+    {
+      "id": "khc-3",
+      "condition_id": "ibs",
+      "condition_name": "IBS (Irritable Bowel Syndrome)",
+      "condition_name_zh": "腸易激綜合症",
+      "category": "digestive",
+      "dietary_guidance_json": {
+        "fodmap": "Consider low-FODMAP diet under dietitian guidance",
+        "fiber": "Soluble fiber (oats, psyllium) may help; insoluble fiber may worsen",
+        "fat": "High-fat meals can trigger symptoms",
+        "caffeine": "Can stimulate gut — may trigger diarrhea",
+        "alcohol": "Common trigger",
+        "spicy_foods": "Common trigger",
+        "meal_size": "Smaller, more frequent meals may help"
+      },
+      "nutrients_to_watch_json": [
+        {
+          "nutrient": "Fat",
+          "threshold": ">15g per serving",
+          "rationale": "High fat can trigger IBS symptoms",
+          "rationale_zh": "高脂肪可引發腸易激症狀"
+        }
+      ],
+      "nutrients_to_encourage_json": [
+        {
+          "nutrient": "Soluble fiber",
+          "rationale": "Psyllium and oat-based fiber are best tolerated",
+          "rationale_zh": "車前子和燕麥基纖維最易耐受"
+        }
+      ],
+      "flagged_ingredients_json": [
+        {
+          "ingredient": "Fructose",
+          "reason": "High FODMAP — poorly absorbed in IBS",
+          "reason_zh": "高FODMAP——在腸易激中吸收不良"
+        },
+        {
+          "ingredient": "Lactose",
+          "reason": "Common IBS trigger due to lactase insufficiency",
+          "reason_zh": "因乳糖酶不足導致的常見腸易激觸發因素"
+        },
+        {
+          "ingredient": "Fructans (wheat, onion, garlic)",
+          "reason": "High FODMAP — fermentable carbohydrate",
+          "reason_zh": "高FODMAP——可發酵碳水化合物"
+        },
+        {
+          "ingredient": "Polyols (sorbitol, mannitol, xylitol)",
+          "reason": "Sugar alcohols — osmotic effect triggers diarrhea",
+          "reason_zh": "糖醇——滲透效應引發腹瀉"
+        },
+        {
+          "ingredient": "Galacto-oligosaccharides (legumes)",
+          "reason": "High FODMAP — causes gas and bloating",
+          "reason_zh": "高FODMAP——導致氣體和腹脹"
+        }
+      ],
+      "summary_en": "IBS affects 10-15% of the global population. The low-FODMAP diet, developed by Monash University, is the most evidence-based dietary intervention. Elimination and reintroduction phases should be supervised by a dietitian.",
+      "summary_zh": "腸易激綜合症影響全球10-15%人口。莫納什大學開發的低FODMAP飲食是最有證據支持的飲食干預。消除和重新引入階段應在營養師監督下進行。"
+    }
+  ],
+  "seq": 10
+}

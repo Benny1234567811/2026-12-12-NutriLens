@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+.tinbase/
+
+# local env — keep real keys out of git
+.env
+
+# OCR debug JPEGs written by the API
+api/debug-scans/

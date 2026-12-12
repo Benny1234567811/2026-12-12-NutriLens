@@ -1,0 +1,65 @@
+{
+  "op": "create_table",
+  "table": "knowledge_country_regs",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "country_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "official_languages_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "food_label_rules_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "allergen_rules_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "nutrition_label_standard",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "approved_additives_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "restricted_ingredients_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "regulatory_body",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "last_updated",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 15
+}

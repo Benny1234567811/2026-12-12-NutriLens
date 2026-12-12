@@ -1,0 +1,217 @@
+{
+  "table": "knowledge_country_regs",
+  "rows": [
+    {
+      "id": "kcr-1",
+      "country": "Hong Kong",
+      "country_zh": "香港",
+      "official_languages_json": [
+        "zh-TW",
+        "en"
+      ],
+      "food_label_rules_json": {
+        "regulations": [
+          "Cap. 132W Food and Drugs (Composition and Labelling) Regulations"
+        ],
+        "mandatory_fields": [
+          "Product name",
+          "List of ingredients",
+          "Allergens",
+          "Net weight",
+          "Best before / Use by date",
+          "Manufacturer / Packer name and address",
+          "Nutrition label (1+7 format)"
+        ],
+        "nutrition_format": "1+7 (Energy + Protein, Total Fat, Saturated Fat, Trans Fat, Carbohydrates, Sugars, Sodium)",
+        "language_requirement": "English OR Chinese OR both (English + Chinese recommended)"
+      },
+      "allergen_rules_json": {
+        "mandatory_declaration": [
+          "Cereals containing gluten",
+          "Crustaceans",
+          "Eggs",
+          "Fish",
+          "Milk",
+          "Molluscs",
+          "Peanuts",
+          "Soybeans",
+          "Tree nuts",
+          "Sulphites (>10mg/kg)"
+        ],
+        "declaration_format": "Must be declared in ingredient list OR separate allergen statement"
+      },
+      "nutrition_label_standard": "1+7 format (HK CFS)",
+      "approved_additives_json": {
+        "colouring_matters": [
+          "Cap. 132H Colouring Matter in Food Regulations"
+        ],
+        "sweeteners": [
+          "Cap. 132U Sweeteners in Food Regulations"
+        ],
+        "preservatives": [
+          "Cap. 132BD Preservatives in Food Regulations"
+        ],
+        "general": "Follows Codex Alimentarius standards where not specified"
+      },
+      "restricted_ingredients_json": [
+        {
+          "ingredient": "Titanium dioxide (E171)",
+          "status": "Still permitted (unlike EU)"
+        },
+        {
+          "ingredient": "Potassium bromate",
+          "status": "Prohibited"
+        },
+        {
+          "ingredient": "Sudan dyes",
+          "status": "Prohibited"
+        }
+      ],
+      "regulatory_body": "Centre for Food Safety (CFS), Food and Environmental Hygiene Department",
+      "last_updated": "2024"
+    },
+    {
+      "id": "kcr-2",
+      "country": "Japan",
+      "country_zh": "日本",
+      "official_languages_json": [
+        "ja"
+      ],
+      "food_label_rules_json": {
+        "regulations": [
+          "Food Labeling Act (Act No. 70 of 2013)",
+          "Food Sanitation Act"
+        ],
+        "mandatory_fields": [
+          "Product name",
+          "List of ingredients (descending order by weight)",
+          "Additives (separated from ingredients with '/' or line)",
+          "Net weight",
+          "Best before / Expiration date",
+          "Storage instructions",
+          "Manufacturer name and address",
+          "Nutrition label",
+          "Allergens"
+        ],
+        "nutrition_format": "Energy, Protein, Fat, Carbohydrates, Sodium (salt equivalent)",
+        "language_requirement": "Japanese"
+      },
+      "allergen_rules_json": {
+        "mandatory_declaration_required": [
+          "Shrimp/Prawn",
+          "Crab",
+          "Wheat",
+          "Buckwheat",
+          "Egg",
+          "Milk",
+          "Peanut",
+          "Walnut"
+        ],
+        "recommended_declaration": [
+          "Abalone",
+          "Squid",
+          "Salmon roe",
+          "Orange",
+          "Cashew",
+          "Kiwi",
+          "Beef",
+          "Sesame",
+          "Salmon",
+          "Mackerel",
+          "Soybean",
+          "Chicken",
+          "Banana",
+          "Pork",
+          "Matsutake mushroom",
+          "Peach",
+          "Yam",
+          "Apple",
+          "Gelatin",
+          "Almond"
+        ],
+        "declaration_format": "Mandatory allergens must be clearly labeled. Additive-derived allergens must also be declared."
+      },
+      "nutrition_label_standard": "Energy + 5 core nutrients (Protein, Fat, Carbohydrates, Sodium as salt equivalent)",
+      "approved_additives_json": {
+        "designated_additives": ">800 designated food additives approved by MHLW",
+        "existing_additives": "Natural additives with history of use in Japan (e.g., gardenia color, kaoliang color)"
+      },
+      "restricted_ingredients_json": [
+        {
+          "ingredient": "Titanium dioxide (E171)",
+          "status": "Still permitted"
+        },
+        {
+          "ingredient": "Potassium bromate",
+          "status": "Usage restricted (must decompose during processing)"
+        }
+      ],
+      "regulatory_body": "Ministry of Health, Labour and Welfare (MHLW) / Consumer Affairs Agency (CAA)",
+      "last_updated": "2024"
+    },
+    {
+      "id": "kcr-3",
+      "country": "South Korea",
+      "country_zh": "韓國",
+      "official_languages_json": [
+        "ko"
+      ],
+      "food_label_rules_json": {
+        "regulations": [
+          "Food Sanitation Act",
+          "Act on Labeling and Advertising of Foods"
+        ],
+        "mandatory_fields": [
+          "Product name",
+          "Type of food",
+          "List of ingredients",
+          "Allergens",
+          "Net weight",
+          "Best before date",
+          "Manufacturer name and address",
+          "Nutrition label",
+          "GM food declaration (if applicable)"
+        ],
+        "nutrition_format": "Energy, Carbohydrates, Sugars, Protein, Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium",
+        "language_requirement": "Korean"
+      },
+      "allergen_rules_json": {
+        "mandatory_declaration": [
+          "Eggs",
+          "Milk",
+          "Buckwheat",
+          "Peanuts",
+          "Soybeans",
+          "Wheat",
+          "Mackerel",
+          "Crab",
+          "Shrimp",
+          "Pork",
+          "Peach",
+          "Tomato",
+          "Sulfites (>10mg/kg)",
+          "Walnuts",
+          "Chicken",
+          "Beef",
+          "Squid",
+          "Shellfish (oyster, abalone, mussel)",
+          "Pine nuts"
+        ],
+        "declaration_format": "Must declare even if present in trace amounts. Allergen information must be highlighted separately."
+      },
+      "nutrition_label_standard": "9 mandatory nutrients",
+      "approved_additives_json": {
+        "food_additives_code": "Korean Food Additives Code — MFDS approved list"
+      },
+      "restricted_ingredients_json": [
+        {
+          "ingredient": "Titanium dioxide (E171)",
+          "status": "Under review following EU ban"
+        }
+      ],
+      "regulatory_body": "Ministry of Food and Drug Safety (MFDS)",
+      "last_updated": "2024"
+    }
+  ],
+  "seq": 13
+}

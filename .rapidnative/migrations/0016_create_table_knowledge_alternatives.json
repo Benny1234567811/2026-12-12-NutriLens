@@ -1,0 +1,80 @@
+{
+  "op": "create_table",
+  "table": "knowledge_alternatives",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "source_product_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "source_product_type",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "alternative_product_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "alternative_product_name_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "alternative_brand",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "alternative_brand_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "why_better_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "why_better_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "improvement_score",
+      "type": "number",
+      "nullable": false
+    },
+    {
+      "name": "diet_compatibility_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "is_premium",
+      "type": "boolean",
+      "nullable": false
+    },
+    {
+      "name": "image_url",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 16
+}

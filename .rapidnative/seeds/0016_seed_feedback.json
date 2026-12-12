@@ -1,0 +1,50 @@
+{
+  "table": "feedback",
+  "rows": [
+    {
+      "id": "fb-1",
+      "user_id": "user-1",
+      "type": "bug",
+      "message": "App crashed when scanning a QR code on a Taiwanese snack",
+      "rating": null,
+      "scan_id": "scan-1",
+      "metadata_json": {
+        "platform": "iOS",
+        "version": "1.0.0-beta"
+      }
+    },
+    {
+      "id": "fb-2",
+      "user_id": "user-1",
+      "type": "recommendation_helpful",
+      "message": "The recommendation for scan-1 was very accurate",
+      "rating": "yes",
+      "scan_id": "scan-1",
+      "metadata_json": {
+        "scanId": "scan-1",
+        "recommendationStatus": "use_caution"
+      }
+    },
+    {
+      "id": "fb-3",
+      "user_id": null,
+      "type": "feature",
+      "message": "Would love a barcode scanner that works offline",
+      "rating": null,
+      "scan_id": null,
+      "metadata_json": {}
+    },
+    {
+      "id": "fb-4",
+      "user_id": "user-1",
+      "type": "general",
+      "message": "Great app! The translations are very accurate for Japanese labels",
+      "rating": null,
+      "scan_id": null,
+      "metadata_json": {
+        "language": "ja"
+      }
+    }
+  ],
+  "seq": 16
+}

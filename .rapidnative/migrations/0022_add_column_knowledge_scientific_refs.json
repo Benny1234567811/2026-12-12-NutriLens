@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "confidence_level",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 22
+}

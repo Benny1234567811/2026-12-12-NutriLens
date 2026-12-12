@@ -1,0 +1,37 @@
+{
+  "table": "food_profiles",
+  "rows": [
+    {
+      "id": "profile-1",
+      "user_id": "user-1",
+      "health_goals_json": [
+        "general-healthy-eating",
+        "heart-health"
+      ],
+      "medical_conditions_json": [
+        "no-conditions"
+      ],
+      "food_allergies_json": [
+        "no-allergies"
+      ],
+      "lifestyle_diets_json": [
+        "clean-eating"
+      ],
+      "religious_preferences_json": [
+        "halal",
+        "no-pork"
+      ],
+      "ingredient_preferences_json": [
+        "msg",
+        "artificial-colours",
+        "artificial-preservatives"
+      ],
+      "preferred_languages_json": [
+        "zh-TW",
+        "en"
+      ],
+      "strictness": "balanced"
+    }
+  ],
+  "seq": 5
+}

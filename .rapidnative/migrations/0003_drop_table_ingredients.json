@@ -1,0 +1,5 @@
+{
+  "op": "drop_table",
+  "table": "ingredients",
+  "seq": 3
+}

@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "country",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 33
+}

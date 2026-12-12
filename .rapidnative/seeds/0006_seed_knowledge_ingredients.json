@@ -1,0 +1,188 @@
+{
+  "table": "knowledge_ingredients",
+  "rows": [
+    {
+      "id": "ki-1",
+      "name": "Monosodium Glutamate",
+      "scientific_name": "Monosodium L-glutamate",
+      "common_names_json": [
+        "MSG",
+        "Ajinomoto",
+        "味の素"
+      ],
+      "alternative_names_json": [
+        "E621",
+        "INS 621",
+        "Flavour enhancer 621"
+      ],
+      "local_names_json": {
+        "ja": "グルタミン酸ナトリウム",
+        "zh-TW": "味精",
+        "zh-CN": "味精",
+        "ko": "글루탐산나트륨"
+      },
+      "category": "Flavour Enhancer",
+      "function": "Enhances umami taste by stimulating glutamate receptors on the tongue",
+      "explanation_en": "MSG is the sodium salt of glutamic acid, an amino acid naturally found in tomatoes, cheese, and seaweed. It was first isolated in 1908 by Japanese scientist Kikunae Ikeda. The FDA classifies it as GRAS (Generally Recognized as Safe). Some individuals report temporary sensitivity symptoms.",
+      "explanation_zh": "味精是谷氨酸的鈉鹽，谷氨酸是天然存在於番茄、芝士和海藻中的氨基酸。1908年由日本科學家池田菊苗首次分離。美國FDA將其歸類為GRAS（普遍認為安全）。部分人報告暫時性敏感症狀。",
+      "safety_summary_en": "FDA GRAS. EFSA ADI: 30 mg/kg body weight. Evidence for 'Chinese Restaurant Syndrome' is weak and not reproducible in blinded studies.",
+      "safety_summary_zh": "FDA GRAS。EFSA每日可接受攝入量：每公斤體重30毫克。'中國餐館綜合症'的證據薄弱，在盲法研究中無法重現。",
+      "evidence_level": "strong",
+      "confidence_level": "high",
+      "dietary_compatibility_json": {
+        "vegan": true,
+        "vegetarian": true,
+        "halal": true,
+        "kosher": true,
+        "keto": true,
+        "paleo": false,
+        "clean-eating": false,
+        "low-fodmap": true
+      },
+      "allergy_info_json": {
+        "is_allergen": false,
+        "cross_reactivity": []
+      },
+      "health_considerations_json": [
+        {
+          "condition": "general",
+          "note_en": "Safe for general population at normal dietary levels",
+          "note_zh": "一般人群在正常飲食水平下安全"
+        },
+        {
+          "condition": "hypertension",
+          "note_en": "Contains sodium — monitor intake if on sodium-restricted diet",
+          "note_zh": "含鈉——如限制鈉攝入請注意用量"
+        }
+      ],
+      "pregnancy_note_en": "Considered safe during pregnancy at normal dietary levels. No evidence of harm.",
+      "pregnancy_note_zh": "正常飲食水平下孕期被認為安全。無危害證據。",
+      "children_note_en": "Safe for children. No special restrictions beyond normal dietary moderation.",
+      "children_note_zh": "兒童安全。除正常飲食節制外無特殊限制。",
+      "common_foods_json": [
+        "Instant noodles",
+        "Snack chips",
+        "Soup bases",
+        "Frozen meals",
+        "Seasoning packets",
+        "Restaurant dishes"
+      ],
+      "related_ingredients_json": [
+        "ki-2",
+        "ki-3"
+      ]
+    },
+    {
+      "id": "ki-2",
+      "name": "Disodium Inosinate",
+      "scientific_name": "Disodium 5'-inosinate",
+      "common_names_json": [
+        "IMP",
+        "E631"
+      ],
+      "alternative_names_json": [
+        "INS 631",
+        "Sodium inosinate"
+      ],
+      "local_names_json": {
+        "ja": "イノシン酸ナトリウム",
+        "zh-TW": "肌苷酸二鈉",
+        "zh-CN": "肌苷酸二钠"
+      },
+      "category": "Flavour Enhancer",
+      "function": "Works synergistically with MSG to amplify umami — 10-20x more potent when combined",
+      "explanation_en": "Disodium inosinate (E631) is a flavour enhancer often used alongside MSG. Together they create a synergistic umami effect far stronger than either alone. Typically derived from fish or meat extracts, though synthetic versions exist.",
+      "explanation_zh": "肌苷酸二鈉（E631）是常與味精一起使用的增味劑。兩者結合產生比單獨使用更強的協同鮮味效果。通常來自魚類或肉類提取物，但也有合成版本。",
+      "safety_summary_en": "FDA GRAS. No known adverse effects at normal dietary levels. Considered safe by EFSA.",
+      "safety_summary_zh": "FDA GRAS。正常飲食水平下無已知不良影響。EFSA認為安全。",
+      "evidence_level": "strong",
+      "confidence_level": "high",
+      "dietary_compatibility_json": {
+        "vegan": "depends",
+        "vegetarian": "depends",
+        "halal": "depends",
+        "kosher": "depends",
+        "keto": true,
+        "paleo": false,
+        "clean-eating": false,
+        "low-fodmap": true
+      },
+      "allergy_info_json": {
+        "is_allergen": false,
+        "cross_reactivity": []
+      },
+      "health_considerations_json": [
+        {
+          "condition": "general",
+          "note_en": "Generally recognized as safe. May be derived from animal sources — check with manufacturer for vegetarian suitability.",
+          "note_zh": "普遍認為安全。可能來自動物來源——素食適用性請諮詢製造商。"
+        }
+      ],
+      "common_foods_json": [
+        "Instant noodles",
+        "Potato chips",
+        "Sauces",
+        "Canned soups",
+        "Seasoning blends"
+      ],
+      "related_ingredients_json": [
+        "ki-1",
+        "ki-3"
+      ]
+    },
+    {
+      "id": "ki-3",
+      "name": "Disodium Guanylate",
+      "scientific_name": "Disodium 5'-guanylate",
+      "common_names_json": [
+        "GMP",
+        "E627"
+      ],
+      "alternative_names_json": [
+        "INS 627"
+      ],
+      "local_names_json": {
+        "ja": "グアニル酸ナトリウム",
+        "zh-TW": "鳥苷酸二鈉"
+      },
+      "category": "Flavour Enhancer",
+      "function": "Umami enhancer, often used in a trio with MSG and disodium inosinate",
+      "explanation_en": "E627 is a flavour enhancer that works in synergy with MSG and disodium inosinate to create a powerful umami profile. Often used in snack foods and instant products.",
+      "explanation_zh": "E627是與味精和肌苷酸二鈉協同作用以創造強烈鮮味的增味劑。常用於零食和即食產品。",
+      "safety_summary_en": "FDA GRAS. Safe at normal consumption levels.",
+      "safety_summary_zh": "FDA GRAS。正常食用水平安全。",
+      "evidence_level": "strong",
+      "confidence_level": "high",
+      "dietary_compatibility_json": {
+        "vegan": "depends",
+        "vegetarian": "depends",
+        "halal": "depends",
+        "keto": true,
+        "paleo": false,
+        "clean-eating": false
+      },
+      "allergy_info_json": {
+        "is_allergen": false,
+        "cross_reactivity": []
+      },
+      "health_considerations_json": [
+        {
+          "condition": "gout",
+          "note_en": "May be derived from yeast or fish. Purine content varies — gout patients should verify source.",
+          "note_zh": "可能來自酵母或魚類。嘌呤含量各異——痛風患者應確認來源。"
+        }
+      ],
+      "common_foods_json": [
+        "Instant noodles",
+        "Seasoning powders",
+        "Snack foods",
+        "Gravy mixes"
+      ],
+      "related_ingredients_json": [
+        "ki-1",
+        "ki-2"
+      ]
+    }
+  ],
+  "seq": 6
+}

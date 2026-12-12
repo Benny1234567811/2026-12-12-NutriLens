@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "food_profiles",
+  "column": {
+    "name": "country",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 21
+}

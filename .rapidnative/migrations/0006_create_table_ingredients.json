@@ -1,0 +1,65 @@
+{
+  "op": "create_table",
+  "table": "ingredients",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "scan_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "original_text",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "translated_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "translated_zh",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "verdict",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "is_additive",
+      "type": "boolean",
+      "nullable": false
+    },
+    {
+      "name": "explanation_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "explanation_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "health_standard",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 6
+}

@@ -1,0 +1,5 @@
+{
+  "op": "drop_table",
+  "table": "scans",
+  "seq": 4
+}

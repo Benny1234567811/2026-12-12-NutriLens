@@ -1,0 +1,60 @@
+{
+  "op": "create_table",
+  "table": "knowledge_scientific_refs",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "organization",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "reference_title",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "publication_date",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "evidence_level",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "last_reviewed",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "reference_url",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "topic_tags_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "summary_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "summary_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 14
+}

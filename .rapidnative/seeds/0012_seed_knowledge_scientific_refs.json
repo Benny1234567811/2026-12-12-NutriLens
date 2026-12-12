@@ -1,0 +1,58 @@
+{
+  "table": "knowledge_scientific_refs",
+  "rows": [
+    {
+      "id": "ksr-1",
+      "organization": "WHO / IARC",
+      "reference_title": "IARC Monographs on the Evaluation of Carcinogenic Risks to Humans — Volume 134: Aspartame",
+      "publication_date": "2023-07-14",
+      "evidence_level": "authoritative",
+      "last_reviewed": "2023-07",
+      "reference_url": "https://publications.iarc.fr/619",
+      "topic_tags_json": [
+        "aspartame",
+        "artificial sweeteners",
+        "carcinogenicity",
+        "food additives"
+      ],
+      "summary_en": "IARC classified aspartame as Group 2B (possibly carcinogenic to humans) based on limited evidence for hepatocellular carcinoma. JECFA reaffirmed the acceptable daily intake of 0–40 mg/kg body weight.",
+      "summary_zh": "IARC基於對肝細胞癌的有限證據將阿斯巴甜歸類為2B類（可能對人類致癌）。JECFA重申每日可接受攝入量為0-40毫克/公斤體重。"
+    },
+    {
+      "id": "ksr-2",
+      "organization": "BMJ (British Medical Journal)",
+      "reference_title": "Ultra-processed food intake and risk of cardiovascular disease: prospective cohort study (NutriNet-Santé)",
+      "publication_date": "2019-05-29",
+      "evidence_level": "strong",
+      "last_reviewed": "2019",
+      "reference_url": "https://www.bmj.com/content/365/bmj.l1451",
+      "topic_tags_json": [
+        "ultra-processed foods",
+        "NOVA",
+        "cardiovascular disease",
+        "cohort study"
+      ],
+      "summary_en": "A 10% increase in the proportion of ultra-processed foods in the diet was associated with a 12% increase in cardiovascular disease risk (HR 1.12, 95% CI 1.05 to 1.20) in a large French cohort (n=105,159).",
+      "summary_zh": "在一項大型法國隊列研究（n=105,159）中，飲食中超加工食品比例每增加10%，心血管疾病風險增加12%（HR 1.12，95% CI 1.05至1.20）。"
+    },
+    {
+      "id": "ksr-3",
+      "organization": "EFSA (European Food Safety Authority)",
+      "reference_title": "Safety assessment of titanium dioxide (E171) as a food additive",
+      "publication_date": "2021-05-06",
+      "evidence_level": "authoritative",
+      "last_reviewed": "2021",
+      "reference_url": "https://www.efsa.europa.eu/en/efsajournal/pub/6585",
+      "topic_tags_json": [
+        "titanium dioxide",
+        "E171",
+        "food additives",
+        "genotoxicity",
+        "safety"
+      ],
+      "summary_en": "EFSA concluded that E171 can no longer be considered safe as a food additive due to genotoxicity concerns. After oral ingestion, absorption of TiO2 particles is low but they can accumulate in the body.",
+      "summary_zh": "EFSA得出結論，由於基因毒性擔憂，E171不再被視為安全的食品添加劑。口服攝入後，TiO2顆粒的吸收率低但可在體內積累。"
+    }
+  ],
+  "seq": 12
+}

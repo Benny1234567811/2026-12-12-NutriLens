@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "related_ingredients_json",
+    "type": "json",
+    "nullable": true
+  },
+  "seq": 31
+}

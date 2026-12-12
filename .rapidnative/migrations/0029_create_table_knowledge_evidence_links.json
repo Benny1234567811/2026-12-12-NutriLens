@@ -1,0 +1,40 @@
+{
+  "op": "create_table",
+  "table": "knowledge_evidence_links",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "evidence_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "target_type",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "target_id",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "relationship_description_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "relationship_description_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 29
+}

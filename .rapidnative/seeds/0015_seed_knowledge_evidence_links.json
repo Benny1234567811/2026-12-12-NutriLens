@@ -1,0 +1,30 @@
+{
+  "table": "knowledge_evidence_links",
+  "rows": [
+    {
+      "id": "kel-1",
+      "evidence_id": "ksr-1",
+      "target_type": "knowledge_additive",
+      "target_id": "ka-3",
+      "relationship_description_en": "IARC Monograph Volume 134 directly evaluates aspartame (E951) carcinogenicity",
+      "relationship_description_zh": "IARC專著第134卷直接評估阿斯巴甜（E951）的致癌性"
+    },
+    {
+      "id": "kel-2",
+      "evidence_id": "ksr-2",
+      "target_type": "knowledge_nutrition",
+      "target_id": "knu-4",
+      "relationship_description_en": "BMJ cohort study provides primary evidence linking ultra-processed food to cardiovascular disease",
+      "relationship_description_zh": "《英國醫學期刊》隊列研究提供超加工食品與心血管疾病關聯的主要證據"
+    },
+    {
+      "id": "kel-3",
+      "evidence_id": "ksr-3",
+      "target_type": "knowledge_additive",
+      "target_id": "ka-2",
+      "relationship_description_en": "EFSA safety assessment for titanium dioxide (E171) as food additive",
+      "relationship_description_zh": "EFSA對二氧化鈦（E171）作為食品添加劑的安全評估"
+    }
+  ],
+  "seq": 15
+}

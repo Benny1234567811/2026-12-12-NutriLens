@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "scans",
+  "column": {
+    "name": "barcode",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 17
+}

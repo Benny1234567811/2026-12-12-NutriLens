@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "country_region_json",
+    "type": "json",
+    "nullable": true
+  },
+  "seq": 28
+}

@@ -1,0 +1,43 @@
+{
+  "op": "create_table",
+  "table": "feedback",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "user_id",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "type",
+      "type": "text"
+    },
+    {
+      "name": "message",
+      "type": "text"
+    },
+    {
+      "name": "rating",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "scan_id",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "metadata_json",
+      "type": "json",
+      "nullable": true
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 35
+}

@@ -1,0 +1,65 @@
+{
+  "op": "create_table",
+  "table": "knowledge_allergens",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "allergen_name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "allergen_name_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "official_status_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "hidden_sources_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "cross_contamination_note_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "cross_contamination_note_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "regional_labeling_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "common_foods_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "severity_level",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 10
+}

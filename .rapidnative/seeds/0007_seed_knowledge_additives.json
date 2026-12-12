@@ -1,0 +1,65 @@
+{
+  "table": "knowledge_additives",
+  "rows": [
+    {
+      "id": "ka-1",
+      "name": "Caramel Color",
+      "e_number": "E150",
+      "ins_number": "150",
+      "purpose_en": "Brown food colouring produced by heating carbohydrates",
+      "category": "Colourant",
+      "safety_info_en": "Class III and IV caramel colours (E150c/d) may contain 4-methylimidazole (4-MEI), classified by IARC as Group 2B (possibly carcinogenic to humans). Class I (E150a) is considered the safest variant.",
+      "safety_info_zh": "第三類和第四類焦糖色素（E150c/d）可能含有4-甲基咪唑（4-MEI），被IARC列為2B類（可能對人類致癌）。第一類（E150a）被認為是最安全的變體。",
+      "regulatory_status_json": {
+        "US": "FDA approved with limits on 4-MEI in California (Proposition 65)",
+        "EU": "EFSA re-evaluated in 2011 — ADI of 300 mg/kg bw for Class I, lower for III/IV",
+        "JP": "Approved without specific restrictions",
+        "HK": "Permitted colouring matter under Cap. 132H"
+      },
+      "description_en": "Made by heating sugar or starch with food-grade acids, alkalis, or salts. Four classes exist (I-IV) depending on manufacturing process. Class I = plain caramel, Class IV = sulfite ammonia caramel (darkest).",
+      "description_zh": "通過加熱糖或澱粉與食品級酸、鹼或鹽製成。根據製造工藝分為四類（I-IV）。第一類=普通焦糖，第四類=亞硫酸銨焦糖（最深色）。",
+      "restricted_in_json": []
+    },
+    {
+      "id": "ka-2",
+      "name": "Titanium Dioxide",
+      "e_number": "E171",
+      "ins_number": "171",
+      "purpose_en": "White pigment and opacifier used to brighten food products",
+      "category": "Colourant",
+      "safety_info_en": "EFSA revoked safety approval in 2022, citing genotoxicity concerns (DNA damage potential). No longer permitted as a food additive in the EU as of August 2022. Still approved in US, Japan, and Hong Kong.",
+      "safety_info_zh": "EFSA於2022年撤銷安全批准，理由是基因毒性擔憂（DNA損傷潛力）。自2022年8月起在歐盟不再允許作為食品添加劑。在美國、日本和香港仍獲批准。",
+      "regulatory_status_json": {
+        "EU": "BANNED as food additive (2022)",
+        "US": "FDA approved — under review",
+        "JP": "Approved",
+        "HK": "Permitted under Cap. 132H"
+      },
+      "description_en": "Naturally occurring mineral used as a whitening agent in candies, chewing gum, baked goods, and toothpaste. Nanoparticle form raises the most concern.",
+      "description_zh": "天然礦物，用作糖果、口香糖、烘焙食品和牙膏中的增白劑。納米顆粒形式引起最大關注。",
+      "restricted_in_json": [
+        "EU"
+      ]
+    },
+    {
+      "id": "ka-3",
+      "name": "Aspartame",
+      "e_number": "E951",
+      "ins_number": "951",
+      "purpose_en": "High-intensity artificial sweetener, ~200x sweeter than sugar",
+      "category": "Sweetener",
+      "safety_info_en": "IARC classified as Group 2B (possibly carcinogenic) in July 2023. JECFA reaffirmed ADI of 40 mg/kg body weight as safe. Contains phenylalanine — dangerous for people with phenylketonuria (PKU).",
+      "safety_info_zh": "IARC於2023年7月分類為2B類（可能致癌）。JECFA重申每日可接受攝入量40毫克/公斤體重為安全。含苯丙氨酸——對苯丙酮尿症（PKU）患者危險。",
+      "regulatory_status_json": {
+        "US": "FDA approved",
+        "EU": "EFSA approved, ADI 40 mg/kg",
+        "JP": "Approved",
+        "HK": "Permitted sweetener"
+      },
+      "description_en": "Discovered in 1965. Made from two amino acids: aspartic acid and phenylalanine. Used in thousands of 'diet' and 'sugar-free' products worldwide.",
+      "description_zh": "1965年發現。由兩種氨基酸製成：天冬氨酸和苯丙氨酸。用於全球數千種'減肥'和'無糖'產品。",
+      "restricted_in_json": []
+    }
+  ],
+  "seq": 7
+}

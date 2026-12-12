@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "knowledge_scientific_refs",
+  "column": {
+    "name": "source_reference",
+    "type": "text",
+    "nullable": true
+  },
+  "seq": 30
+}

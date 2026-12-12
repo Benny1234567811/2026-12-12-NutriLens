@@ -1,0 +1,10 @@
+{
+  "op": "add_column",
+  "table": "scans",
+  "column": {
+    "name": "certifications_json",
+    "type": "json",
+    "nullable": true
+  },
+  "seq": 20
+}

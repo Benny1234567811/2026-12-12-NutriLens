@@ -1,0 +1,70 @@
+{
+  "op": "create_table",
+  "table": "knowledge_additives",
+  "columns": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "e_number",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "ins_number",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "purpose_en",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "nullable": false
+    },
+    {
+      "name": "safety_info_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "safety_info_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "regulatory_status_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "description_en",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "description_zh",
+      "type": "text",
+      "nullable": true
+    },
+    {
+      "name": "restricted_in_json",
+      "type": "json",
+      "nullable": false
+    },
+    {
+      "name": "createdAt",
+      "type": "timestamp"
+    }
+  ],
+  "seq": 9
+}
